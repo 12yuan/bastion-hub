@@ -1,0 +1,52 @@
+# Go
+backend/bastion-hub
+backend/bastion-hub.exe
+backend/data/
+backend/*.db
+backend/tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.npm
+frontend/.eslintcache
+frontend/*.local
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build
+build/
+dist/
+out/
+
+# Temporary
+tmp/
+temp/
